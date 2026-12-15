@@ -1,6 +1,6 @@
 # Namaste Mart: End-to-End Data Engineering Project in Snowflake
 
-Scripts are in [sql/](sql/).
+Scripts are in [sql/](sql/). For a diagram of how data moves from stage to RAW, CLEAN and MARTS, see [FLOW.md](FLOW.md).
 
 ```text
 Run the scripts in order, one chapter at a time, in a Snowsight worksheet.
